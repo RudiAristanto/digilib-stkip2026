@@ -51,7 +51,7 @@
 
                             <a
                                 href="{{ route('documents.show', $download->document) }}"
-                                class="text-lg font-semibold text-blue-800 hover:text-blue-600"
+                                class="text-lg font-semibold text-teal-800 hover:text-teal-600"
                             >
                                 {{ $download->document?->judul ?? 'Dokumen tidak tersedia' }}
                             </a>

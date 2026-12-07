@@ -1,12 +1,12 @@
 <article
-    class="group relative overflow-hidden rounded-2xl border border-slate-200/90 bg-white p-5 sm:p-6 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-blue-400 hover:shadow-lg"
+    class="group relative overflow-hidden rounded-2xl border border-slate-200/90 bg-white p-5 sm:p-6 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-teal-400 hover:shadow-lg"
 >
     <div class="flex flex-col gap-4">
 
         {{-- Top: Category & Year --}}
         <div class="flex flex-wrap items-center justify-between gap-2">
             <div class="flex flex-wrap items-center gap-2">
-                <span class="inline-flex items-center rounded-lg bg-blue-50 px-2.5 py-1 text-xs font-bold text-blue-700 ring-1 ring-inset ring-blue-700/10">
+                <span class="inline-flex items-center rounded-lg bg-teal-50 px-2.5 py-1 text-xs font-bold text-teal-700 ring-1 ring-inset ring-teal-700/10">
                     {{ $document->category?->nama_kategori ?? 'Dokumen' }}
                 </span>
 
@@ -28,7 +28,7 @@
 
         {{-- Title --}}
         <div>
-            <h3 class="text-lg sm:text-xl font-bold tracking-tight text-slate-900 group-hover:text-blue-600 transition-colors duration-200">
+            <h3 class="text-lg sm:text-xl font-bold tracking-tight text-slate-900 group-hover:text-teal-600 transition-colors duration-200">
                 <a href="{{ route('documents.show', $document) }}" class="focus:outline-none">
                     {{ $document->judul }}
                 </a>
@@ -45,7 +45,7 @@
                             loading="lazy"
                         >
                     @else
-                        <div class="flex h-7 w-7 items-center justify-center rounded-full bg-blue-100 text-blue-700 text-xs font-bold">
+                        <div class="flex h-7 w-7 items-center justify-center rounded-full bg-teal-100 text-teal-700 text-xs font-bold">
                             {{ mb_substr($document->author->nama_penulis, 0, 1) }}
                         </div>
                     @endif
@@ -74,8 +74,8 @@
         <div class="mt-2 flex flex-wrap items-center justify-between gap-3 border-t border-slate-100 pt-4">
             <div class="flex items-center gap-4 text-xs font-semibold text-slate-400">
                 @if($document->total_pages)
-                    <span class="inline-flex items-center gap-1.5 text-blue-600 bg-blue-50 px-2 py-0.5 rounded-md font-medium" title="Jumlah Halaman">
-                        <x-heroicon-o-document-duplicate class="h-3.5 w-3.5 text-blue-500" />
+                    <span class="inline-flex items-center gap-1.5 text-teal-600 bg-teal-50 px-2 py-0.5 rounded-md font-medium" title="Jumlah Halaman">
+                        <x-heroicon-o-document-duplicate class="h-3.5 w-3.5 text-teal-500" />
                         {{ $document->total_pages }} Hlm
                     </span>
                 @endif
@@ -93,7 +93,7 @@
 
             <a
                 href="{{ route('documents.show', $document) }}"
-                class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-blue-600 hover:text-blue-800 transition"
+                class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-teal-600 hover:text-teal-800 transition"
             >
                 <span>Lihat Detail</span>
                 <x-heroicon-o-arrow-right class="h-4 w-4 transition-transform group-hover:translate-x-1" />

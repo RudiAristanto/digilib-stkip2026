@@ -113,7 +113,7 @@
     ])
 </head>
 
-<body class="bg-slate-50 text-slate-800 antialiased selection:bg-blue-600 selection:text-white min-h-screen flex flex-col justify-between">
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-teal-600 selection:text-white min-h-screen flex flex-col justify-between">
 
     @include('partials.navbar')
 
@@ -128,7 +128,7 @@
 {{-- Global Page Loader --}}
 <div
     id="page-loader"
-    class="fixed inset-0 z-[9999] hidden items-center justify-center bg-slate-900/40 backdrop-blur-md transition-opacity duration-300"
+    class="fixed inset-0 z-[9999] hidden items-center justify-center bg-teal-700/40 backdrop-blur-md transition-opacity duration-300"
 >
     <div class="flex flex-col items-center bg-white/95 px-8 py-6 rounded-2xl shadow-2xl border border-white/50">
 
@@ -136,7 +136,7 @@
 
             <div class="absolute inset-0 animate-spin rounded-full
                         border-4 border-slate-100
-                        border-t-blue-600">
+                        border-t-teal-600">
             </div>
 
             <img

@@ -13,7 +13,7 @@
                     class="mx-auto h-20 w-auto"
                 >
 
-                <h1 class="mt-4 text-3xl font-bold text-blue-800">
+                <h1 class="mt-4 text-3xl font-bold text-teal-800">
                     DIGILIB STKIP
                 </h1>
 
@@ -49,7 +49,7 @@
 
                         <x-text-input
                             id="email"
-                            class="mt-2 block w-full rounded-xl border-slate-300 focus:border-blue-600 focus:ring-blue-600"
+                            class="mt-2 block w-full rounded-xl border-slate-300 focus:border-teal-600 focus:ring-teal-600"
                             type="email"
                             name="email"
                             :value="old('email')"
@@ -75,7 +75,7 @@
 
                         <x-text-input
                             id="password"
-                            class="mt-2 block w-full rounded-xl border-slate-300 focus:border-blue-600 focus:ring-blue-600"
+                            class="mt-2 block w-full rounded-xl border-slate-300 focus:border-teal-600 focus:ring-teal-600"
                             type="password"
                             name="password"
                             required
@@ -98,7 +98,7 @@
                             <input
                                 id="remember_me"
                                 type="checkbox"
-                                class="rounded border-slate-300 text-blue-600 shadow-sm focus:ring-blue-500"
+                                class="rounded border-slate-300 text-teal-600 shadow-sm focus:ring-teal-500"
                                 name="remember"
                             >
 
@@ -114,9 +114,9 @@
 
                         <button
                             type="submit"
-                            class="w-full rounded-xl bg-blue-700 px-5 py-3
+                            class="w-full rounded-xl bg-teal-700 px-5 py-3
                                    font-semibold text-white transition
-                                   hover:bg-blue-800"
+                                   hover:bg-teal-800"
                         >
                             Masuk
                         </button>
@@ -125,7 +125,7 @@
 
                             <a
                                 href="{{ route('password.request') }}"
-                                class="text-center text-sm font-medium text-blue-700 hover:text-blue-900"
+                                class="text-center text-sm font-medium text-teal-700 hover:text-teal-900"
                             >
                                 Lupa password?
                             </a>
@@ -151,7 +151,7 @@
 
                 <a
                     href="{{ route('home') }}"
-                    class="inline-flex items-center gap-2 text-sm font-medium text-slate-500 hover:text-blue-700"
+                    class="inline-flex items-center gap-2 text-sm font-medium text-slate-500 hover:text-teal-700"
                 >
                     <x-heroicon-o-arrow-left class="h-4 w-4" />
 

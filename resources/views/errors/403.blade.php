@@ -8,9 +8,9 @@
 
         {{-- Icon & Badge --}}
         <div class="relative inline-flex items-center justify-center mb-6">
-            <div class="absolute -inset-2 rounded-full bg-blue-500/10 blur-xl"></div>
-            <div class="relative flex h-24 w-24 items-center justify-center rounded-3xl bg-blue-50 ring-1 ring-blue-100 shadow-md">
-                <x-heroicon-o-lock-closed class="h-12 w-12 text-blue-600" />
+            <div class="absolute -inset-2 rounded-full bg-teal-500/10 blur-xl"></div>
+            <div class="relative flex h-24 w-24 items-center justify-center rounded-3xl bg-teal-50 ring-1 ring-teal-100 shadow-md">
+                <x-heroicon-o-lock-closed class="h-12 w-12 text-teal-600" />
             </div>
             <span class="absolute -bottom-1 -right-1 flex h-8 w-8 items-center justify-center rounded-full bg-amber-500 text-white shadow-sm ring-4 ring-white">
                 <x-heroicon-o-exclamation-triangle class="h-4 w-4" />
@@ -35,9 +35,9 @@
         </p>
 
         {{-- Notice for non-members --}}
-        <div class="mt-6 rounded-2xl border border-blue-100 bg-blue-50/70 p-4 text-xs sm:text-sm text-slate-600 leading-relaxed text-left">
+        <div class="mt-6 rounded-2xl border border-teal-100 bg-teal-50/70 p-4 text-xs sm:text-sm text-slate-600 leading-relaxed text-left">
             <div class="flex items-start gap-3">
-                <x-heroicon-o-information-circle class="h-5 w-5 text-blue-600 shrink-0 mt-0.5" />
+                <x-heroicon-o-information-circle class="h-5 w-5 text-teal-600 shrink-0 mt-0.5" />
                 <div>
                     <span class="font-bold text-slate-800">Belum memiliki akun anggota?</span>
                     <p class="mt-0.5 text-slate-600">
@@ -51,7 +51,7 @@
         <div class="mt-7 flex flex-col sm:flex-row items-center justify-center gap-3">
             <a
                 href="{{ route('login') }}"
-                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-xl bg-blue-600 px-7 py-3.5 text-sm font-bold text-white shadow-md hover:bg-blue-700 active:scale-[0.98] transition"
+                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-xl bg-teal-600 px-7 py-3.5 text-sm font-bold text-white shadow-md hover:bg-teal-700 active:scale-[0.98] transition"
             >
                 <x-heroicon-o-arrow-right-on-rectangle class="h-5 w-5" />
                 <span>Masuk dengan Akun Anda</span>
@@ -62,7 +62,7 @@
         <div class="mt-8 pt-6 border-t border-slate-200/80">
             <a
                 href="{{ url()->previous() != url()->current() ? url()->previous() : route('documents.index') }}"
-                class="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-slate-500 hover:text-blue-600 transition"
+                class="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-slate-500 hover:text-teal-600 transition"
             >
                 <x-heroicon-o-arrow-left class="h-4 w-4" />
                 <span>Kembali ke Halaman Sebelumnya</span>

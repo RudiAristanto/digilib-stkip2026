@@ -11,13 +11,13 @@
         {{-- Hero Card --}}
         <div class="relative overflow-hidden rounded-3xl border border-slate-200/90 bg-white p-6 sm:p-10 lg:p-12 shadow-sm">
 
-            <div class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-blue-600 mb-2">
-                <span class="h-1.5 w-1.5 rounded-full bg-blue-600"></span>
+            <div class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-teal-600 mb-2">
+                <span class="h-1.5 w-1.5 rounded-full bg-teal-600"></span>
                 Tentang Repositori
             </div>
 
             <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-slate-900 leading-tight">
-                DIGILIB <span class="text-blue-600">STKIP</span>
+                DIGILIB <span class="text-teal-600">STKIP</span>
             </h1>
 
             <p class="mt-6 text-base sm:text-lg leading-relaxed text-slate-600">
@@ -31,8 +31,8 @@
             {{-- 3 Value Pillars --}}
             <div class="mt-10 grid gap-5 sm:grid-cols-3">
 
-                <div class="group rounded-2xl border border-slate-100 bg-slate-50/60 p-6 transition-all duration-200 hover:bg-blue-50/50 hover:border-blue-100">
-                    <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-blue-600 text-white shadow-sm mb-4">
+                <div class="group rounded-2xl border border-slate-100 bg-slate-50/60 p-6 transition-all duration-200 hover:bg-teal-50/50 hover:border-teal-100">
+                    <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-teal-600 text-white shadow-sm mb-4">
                         <x-heroicon-o-magnifying-glass class="h-6 w-6" />
                     </div>
 
@@ -45,8 +45,8 @@
                     </p>
                 </div>
 
-                <div class="group rounded-2xl border border-slate-100 bg-slate-50/60 p-6 transition-all duration-200 hover:bg-blue-50/50 hover:border-blue-100">
-                    <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-indigo-600 text-white shadow-sm mb-4">
+                <div class="group rounded-2xl border border-slate-100 bg-slate-50/60 p-6 transition-all duration-200 hover:bg-teal-50/50 hover:border-teal-100">
+                    <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-600 text-white shadow-sm mb-4">
                         <x-heroicon-o-archive-box class="h-6 w-6" />
                     </div>
 
@@ -59,7 +59,7 @@
                     </p>
                 </div>
 
-                <div class="group rounded-2xl border border-slate-100 bg-slate-50/60 p-6 transition-all duration-200 hover:bg-blue-50/50 hover:border-blue-100">
+                <div class="group rounded-2xl border border-slate-100 bg-slate-50/60 p-6 transition-all duration-200 hover:bg-teal-50/50 hover:border-teal-100">
                     <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-600 text-white shadow-sm mb-4">
                         <x-heroicon-o-globe-alt class="h-6 w-6" />
                     </div>

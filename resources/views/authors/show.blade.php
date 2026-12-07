@@ -10,7 +10,7 @@
 
         <a
             href="{{ Route::has('authors.index') ? route('authors.index') : route('documents.index') }}"
-            class="text-sm font-semibold text-blue-700 hover:underline"
+            class="text-sm font-semibold text-teal-700 hover:underline"
         >
             ← Kembali
         </a>

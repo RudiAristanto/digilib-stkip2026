@@ -26,12 +26,12 @@
 
                 <a
                     href="{{ route('authors.show', $author) }}"
-                    class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:border-blue-500 hover:shadow-md"
+                    class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:border-teal-500 hover:shadow-md"
                 >
 
                     <div class="flex items-start gap-4">
 
-                        <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-blue-100 text-blue-700">
+                        <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-teal-100 text-teal-700">
 
                             <x-heroicon-o-user class="h-6 w-6" />
 
@@ -53,7 +53,7 @@
                                 </p>
                             @endif
 
-                            <p class="mt-3 text-sm font-semibold text-blue-700">
+                            <p class="mt-3 text-sm font-semibold text-teal-700">
                                 {{ $author->documents_count }} Dokumen
                             </p>
 

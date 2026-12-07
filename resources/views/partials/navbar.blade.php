@@ -1,4 +1,4 @@
-<nav class="sticky top-0 z-50 border-b border-slate-800 bg-[#0c1527] text-white transition-all duration-300 shadow-md">
+<nav class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/90 backdrop-blur-lg transition-all duration-300">
 
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
 
@@ -8,7 +8,7 @@
             <a href="{{ route('home') }}"
                class="group flex items-center gap-3.5 transition-transform hover:scale-[1.01]">
 
-                <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-white/10 p-2 ring-1 ring-white/15 shadow-sm transition group-hover:bg-white/20">
+                <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-teal-50 p-2 ring-1 ring-teal-100 transition group-hover:bg-teal-100">
                     <img
                         src="{{ asset('images/logo.png') }}"
                         alt="DIGILIB STKIP"
@@ -17,12 +17,12 @@
                 </div>
 
                 <div>
-                    <div class="text-lg font-extrabold tracking-tight text-white group-hover:text-amber-300 transition sm:text-xl">
-                        DIGILIB <span class="text-amber-400">STKIP</span>
+                    <div class="text-lg font-extrabold tracking-tight text-slate-900 transition sm:text-xl">
+                        DIGILIB <span class="text-teal-600">STKIP</span>
                     </div>
 
                     <div class="text-[10px] font-semibold tracking-widest text-slate-400 uppercase">
-                        Digital Library
+                        PGRI Ponorogo
                     </div>
                 </div>
 
@@ -36,8 +36,8 @@
                     href="{{ route('home') }}"
                     class="px-4 py-2 rounded-xl text-sm font-semibold transition-all duration-200
                     {{ request()->routeIs('home')
-                        ? 'bg-blue-600/30 text-amber-300 border border-blue-500/30 shadow-sm'
-                        : 'text-slate-300 hover:text-white hover:bg-white/10' }}"
+                        ? 'bg-teal-50 text-teal-700 ring-1 ring-teal-100'
+                        : 'text-slate-600 hover:text-teal-700 hover:bg-teal-50/60' }}"
                 >
                     Beranda
                 </a>
@@ -46,8 +46,8 @@
                     href="{{ route('documents.index') }}"
                     class="px-4 py-2 rounded-xl text-sm font-semibold transition-all duration-200
                     {{ request()->routeIs('documents.*') || request()->routeIs('pdf.viewer')
-                        ? 'bg-blue-600/30 text-amber-300 border border-blue-500/30 shadow-sm'
-                        : 'text-slate-300 hover:text-white hover:bg-white/10' }}"
+                        ? 'bg-teal-50 text-teal-700 ring-1 ring-teal-100'
+                        : 'text-slate-600 hover:text-teal-700 hover:bg-teal-50/60' }}"
                 >
                     Dokumen
                 </a>
@@ -56,8 +56,8 @@
                     href="{{ route('categories.index') }}"
                     class="px-4 py-2 rounded-xl text-sm font-semibold transition-all duration-200
                     {{ request()->routeIs('categories.*')
-                        ? 'bg-blue-600/30 text-amber-300 border border-blue-500/30 shadow-sm'
-                        : 'text-slate-300 hover:text-white hover:bg-white/10' }}"
+                        ? 'bg-teal-50 text-teal-700 ring-1 ring-teal-100'
+                        : 'text-slate-600 hover:text-teal-700 hover:bg-teal-50/60' }}"
                 >
                     Kategori
                 </a>
@@ -66,8 +66,8 @@
                     href="{{ route('about') }}"
                     class="px-4 py-2 rounded-xl text-sm font-semibold transition-all duration-200
                     {{ request()->routeIs('about')
-                        ? 'bg-blue-600/30 text-amber-300 border border-blue-500/30 shadow-sm'
-                        : 'text-slate-300 hover:text-white hover:bg-white/10' }}"
+                        ? 'bg-teal-50 text-teal-700 ring-1 ring-teal-100'
+                        : 'text-slate-600 hover:text-teal-700 hover:bg-teal-50/60' }}"
                 >
                     Tentang
                 </a>
@@ -85,12 +85,12 @@
 
                         <button
                             type="button"
-                            class="flex items-center gap-2.5 rounded-xl bg-slate-900
+                            class="flex items-center gap-2.5 rounded-xl bg-teal-700
                                    px-4 py-2.5 text-sm font-semibold text-white shadow-sm
-                                   transition hover:bg-slate-800 hover:shadow-md"
+                                   transition hover:bg-teal-800 hover:shadow-md"
                         >
 
-                            <x-heroicon-o-user-circle class="h-5 w-5 shrink-0 text-blue-400" />
+                            <x-heroicon-o-user-circle class="h-5 w-5 shrink-0 text-teal-400" />
 
                             <span class="max-w-[130px] truncate md:max-w-[180px]">
                                 {{ auth()->user()->name }}
@@ -120,7 +120,7 @@
                                 <div class="p-1.5 space-y-0.5">
                                     <a
                                         href="{{ route('dashboard') }}"
-                                        class="flex items-center gap-3 rounded-xl px-3 py-2 text-sm font-medium text-slate-700 hover:bg-blue-50 hover:text-blue-700 transition"
+                                        class="flex items-center gap-3 rounded-xl px-3 py-2 text-sm font-medium text-slate-700 hover:bg-teal-50 hover:text-teal-700 transition"
                                     >
                                         <x-heroicon-o-squares-2x2 class="h-4 w-4 text-slate-400" />
                                         Dashboard
@@ -128,7 +128,7 @@
 
                                     <a
                                         href="{{ route('profile.edit') }}"
-                                        class="flex items-center gap-3 rounded-xl px-3 py-2 text-sm font-medium text-slate-700 hover:bg-blue-50 hover:text-blue-700 transition"
+                                        class="flex items-center gap-3 rounded-xl px-3 py-2 text-sm font-medium text-slate-700 hover:bg-teal-50 hover:text-teal-700 transition"
                                     >
                                         <x-heroicon-o-user class="h-4 w-4 text-slate-400" />
                                         Profil Saya
@@ -136,7 +136,7 @@
 
                                     <a
                                         href="{{ route('user.documents.create') }}"
-                                        class="flex items-center gap-3 rounded-xl px-3 py-2 text-sm font-medium text-slate-700 hover:bg-blue-50 hover:text-blue-700 transition"
+                                        class="flex items-center gap-3 rounded-xl px-3 py-2 text-sm font-medium text-slate-700 hover:bg-teal-50 hover:text-teal-700 transition"
                                     >
                                         <x-heroicon-o-cloud-arrow-up class="h-4 w-4 text-slate-400" />
                                         Upload Dokumen
@@ -169,9 +169,9 @@
 
                     <a
                         href="{{ route('login') }}"
-                        class="hidden items-center gap-2 rounded-xl bg-blue-600
+                        class="hidden items-center gap-2 rounded-xl bg-teal-600
                                px-5 py-2.5 text-sm font-semibold text-white shadow-sm
-                               transition hover:bg-blue-700 hover:shadow-md sm:flex"
+                               transition hover:bg-teal-700 hover:shadow-md sm:flex"
                     >
                         <x-heroicon-o-arrow-right-on-rectangle class="h-4 w-4" />
                         Masuk
@@ -185,8 +185,8 @@
                     type="button"
                     id="mobileMenuButton"
                     class="inline-flex h-11 w-11 items-center justify-center
-                           rounded-xl border border-slate-700 bg-slate-800 text-slate-200 shadow-sm
-                           hover:bg-slate-700 hover:text-white transition lg:hidden"
+                           rounded-xl border border-slate-200 bg-white text-slate-700
+                           hover:bg-teal-50 hover:text-teal-700 transition lg:hidden"
                     aria-label="Buka menu"
                     aria-expanded="false"
                 >
@@ -209,7 +209,7 @@
         {{-- MOBILE MENU --}}
         <div
             id="mobileMenu"
-            class="hidden border-t border-slate-800 bg-[#0c1527] text-white pb-6 pt-4 lg:hidden rounded-b-2xl shadow-xl transition-all"
+            class="hidden border-t border-slate-100 bg-white pb-6 pt-4 lg:hidden rounded-b-2xl shadow-xl transition-all"
         >
 
             <div class="space-y-1.5 px-2">
@@ -218,8 +218,8 @@
                     href="{{ route('home') }}"
                     class="block rounded-xl px-4 py-3 text-sm font-semibold transition
                     {{ request()->routeIs('home')
-                        ? 'bg-blue-600/30 text-amber-300'
-                        : 'text-slate-300 hover:bg-slate-800 hover:text-white' }}"
+                        ? 'bg-teal-50 text-teal-700'
+                        : 'text-slate-700 hover:bg-slate-50' }}"
                 >
                     Beranda
                 </a>
@@ -228,8 +228,8 @@
                     href="{{ route('documents.index') }}"
                     class="block rounded-xl px-4 py-3 text-sm font-semibold transition
                     {{ request()->routeIs('documents.*') || request()->routeIs('pdf.viewer')
-                        ? 'bg-blue-600/30 text-amber-300'
-                        : 'text-slate-300 hover:bg-slate-800 hover:text-white' }}"
+                        ? 'bg-teal-50 text-teal-700'
+                        : 'text-slate-700 hover:bg-slate-50' }}"
                 >
                     Dokumen
                 </a>
@@ -238,8 +238,8 @@
                     href="{{ route('categories.index') }}"
                     class="block rounded-xl px-4 py-3 text-sm font-semibold transition
                     {{ request()->routeIs('categories.*')
-                        ? 'bg-blue-600/30 text-amber-300'
-                        : 'text-slate-300 hover:bg-slate-800 hover:text-white' }}"
+                        ? 'bg-teal-50 text-teal-700'
+                        : 'text-slate-700 hover:bg-slate-50' }}"
                 >
                     Kategori
                 </a>
@@ -248,8 +248,8 @@
                     href="{{ route('about') }}"
                     class="block rounded-xl px-4 py-3 text-sm font-semibold transition
                     {{ request()->routeIs('about')
-                        ? 'bg-blue-600/30 text-amber-300'
-                        : 'text-slate-300 hover:bg-slate-800 hover:text-white' }}"
+                        ? 'bg-teal-50 text-teal-700'
+                        : 'text-slate-700 hover:bg-slate-50' }}"
                 >
                     Tentang
                 </a>
@@ -322,9 +322,9 @@
 
                     <a
                         href="{{ route('login') }}"
-                        class="block rounded-xl bg-blue-600 px-4 py-3
+                        class="block rounded-xl bg-teal-600 px-4 py-3
                                text-center text-sm font-bold text-white shadow-sm
-                               hover:bg-blue-700 transition"
+                               hover:bg-teal-700 transition"
                     >
                         Masuk ke Akun
                     </a>

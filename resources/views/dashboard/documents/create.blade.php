@@ -42,7 +42,7 @@
                         name="judul"
                         value="{{ old('judul') }}"
                         required
-                        class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:border-blue-600 focus:ring-blue-600">
+                        class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:border-teal-600 focus:ring-teal-600">
 
                     @error('judul')
                         <p class="mt-1 text-sm text-red-600">
@@ -287,7 +287,7 @@
 
                 <button
                     type="submit"
-                    class="rounded-xl bg-blue-700 px-6 py-3 font-semibold text-white hover:bg-blue-800">
+                    class="rounded-xl bg-teal-700 px-6 py-3 font-semibold text-white hover:bg-teal-800">
 
                     Upload Dokumen
 

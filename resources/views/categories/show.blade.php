@@ -12,7 +12,7 @@
 
             <a
                 href="{{ route('categories.index') }}"
-                class="text-sm font-semibold text-blue-700"
+                class="text-sm font-semibold text-teal-700"
             >
                 ← Kembali ke Kategori
             </a>

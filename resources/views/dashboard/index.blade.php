@@ -106,9 +106,9 @@
                     <a
                         href="{{ route('user.documents.index') }}"
                         class="inline-flex items-center gap-2 rounded-xl
-                            border border-blue-700 px-4 py-2.5
-                            font-semibold text-blue-700
-                            transition hover:bg-blue-50"
+                            border border-teal-700 px-4 py-2.5
+                            font-semibold text-teal-700
+                            transition hover:bg-teal-50"
                     >
                         <x-heroicon-o-document-text class="h-5 w-5" />
 
@@ -132,9 +132,9 @@
                     <a
                         href="{{ route('user.documents.create') }}"
                         class="inline-flex items-center gap-2 rounded-xl
-                            bg-blue-700 px-4 py-2.5
+                            bg-teal-700 px-4 py-2.5
                             font-semibold text-white
-                            transition hover:bg-blue-800"
+                            transition hover:bg-teal-800"
                     >
                         <x-heroicon-o-plus class="h-5 w-5" />
 
@@ -172,7 +172,7 @@
             </div>
 
             <div class="flex h-11 w-11 items-center justify-center
-                        rounded-xl bg-blue-50 text-blue-700">
+                        rounded-xl bg-teal-50 text-teal-700">
                 <x-heroicon-o-document-text class="h-6 w-6" />
             </div>
 
@@ -286,13 +286,13 @@
                     Total Download
                 </p>
 
-                <p class="mt-2 text-3xl font-bold text-blue-700">
+                <p class="mt-2 text-3xl font-bold text-teal-700">
                     {{ number_format($stats['downloads']) }}
                 </p>
             </div>
 
             <div class="flex h-11 w-11 items-center justify-center
-                        rounded-xl bg-indigo-50 text-indigo-600">
+                        rounded-xl bg-emerald-50 text-emerald-600">
                 <x-heroicon-o-arrow-down-tray class="h-6 w-6" />
             </div>
 
@@ -338,8 +338,8 @@
 
                 <a
                     href="{{ route('user.documents.index') }}"
-                    class="text-sm font-semibold text-blue-700
-                           hover:text-blue-800"
+                    class="text-sm font-semibold text-teal-700
+                           hover:text-teal-800"
                 >
                     Lihat Semua
                 </a>
@@ -501,7 +501,7 @@
 
                 <div class="flex h-10 w-10 items-center
                             justify-center rounded-xl
-                            bg-blue-50 text-blue-700">
+                            bg-teal-50 text-teal-700">
 
                     <x-heroicon-o-bell class="h-5 w-5" />
 
@@ -534,7 +534,7 @@
                                     ? 'bg-emerald-50 text-emerald-600'
                                     : ($status === 'rejected'
                                         ? 'bg-red-50 text-red-600'
-                                        : 'bg-blue-50 text-blue-600') }}
+                                        : 'bg-teal-50 text-teal-600') }}
                             ">
 
                                 @if($status === 'published')

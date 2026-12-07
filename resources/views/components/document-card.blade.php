@@ -25,7 +25,7 @@
     <div class="p-5">
 
         <span
-            class="inline-block px-3 py-1 rounded-full text-xs bg-blue-100 text-blue-700">
+            class="inline-block px-3 py-1 rounded-full text-xs bg-teal-100 text-teal-700">
 
             {{ $document->category->nama_kategori }}
 
@@ -82,7 +82,7 @@
 
             <a
                 href="{{ route('documents.read',$document) }}"
-                class="text-center py-2 rounded-lg bg-blue-600 text-white hover:bg-blue-700">
+                class="text-center py-2 rounded-lg bg-teal-600 text-white hover:bg-teal-700">
 
                 Baca
 

@@ -10,8 +10,8 @@
 
         {{-- Header --}}
         <div class="mb-8">
-            <div class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-blue-600 mb-2">
-                <span class="h-1.5 w-1.5 rounded-full bg-blue-600"></span>
+            <div class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-teal-600 mb-2">
+                <span class="h-1.5 w-1.5 rounded-full bg-teal-600"></span>
                 Repositori Digital
             </div>
 
@@ -30,7 +30,7 @@
               action="{{ route('documents.index') }}"
               class="mb-8">
 
-            <div class="relative flex flex-col sm:flex-row items-stretch gap-2 rounded-2xl bg-white p-2 shadow-sm ring-1 ring-slate-200 focus-within:ring-2 focus-within:ring-blue-500 transition-all">
+            <div class="relative flex flex-col sm:flex-row items-stretch gap-2 rounded-2xl bg-white p-2 shadow-sm ring-1 ring-slate-200 focus-within:ring-2 focus-within:ring-teal-500 transition-all">
 
                 <div class="relative flex-1 flex items-center">
                     <div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-4 text-slate-400">
@@ -46,7 +46,7 @@
 
                 <button
                     type="submit"
-                    class="rounded-xl bg-blue-600 px-7 py-3 text-sm sm:text-base font-bold text-white shadow-sm hover:bg-blue-700 active:scale-[0.98] transition">
+                    class="rounded-xl bg-teal-600 px-7 py-3 text-sm sm:text-base font-bold text-white shadow-sm hover:bg-teal-700 active:scale-[0.98] transition">
                     Cari Dokumen
                 </button>
 
@@ -65,7 +65,7 @@
                     <div class="mb-5 flex items-center justify-between pb-3 border-b border-slate-100">
 
                         <div class="flex items-center gap-2">
-                            <x-heroicon-o-funnel class="h-5 w-5 text-blue-600" />
+                            <x-heroicon-o-funnel class="h-5 w-5 text-teal-600" />
                             <h2 class="text-base font-bold text-slate-900">
                                 Filter Dokumen
                             </h2>
@@ -73,7 +73,7 @@
 
                         <a
                             href="{{ route('documents.index') }}"
-                            class="text-xs font-semibold text-slate-500 hover:text-blue-600 transition">
+                            class="text-xs font-semibold text-slate-500 hover:text-teal-600 transition">
                             Reset
                         </a>
 
@@ -105,7 +105,7 @@
 
                             <select
                                 name="category"
-                                class="w-full rounded-xl border border-slate-200 bg-slate-50/50 px-3 py-2.5 text-sm text-slate-700 focus:border-blue-500 focus:bg-white focus:ring-2 focus:ring-blue-100 transition">
+                                class="w-full rounded-xl border border-slate-200 bg-slate-50/50 px-3 py-2.5 text-sm text-slate-700 focus:border-teal-500 focus:bg-white focus:ring-2 focus:ring-teal-100 transition">
 
                                 <option value="">
                                     Semua Kategori
@@ -141,7 +141,7 @@
                                 @foreach($studyPrograms as $prodi)
 
                                     <label
-                                        class="flex cursor-pointer items-start gap-2.5 rounded-lg p-1.5 text-xs sm:text-sm text-slate-600 transition hover:bg-slate-50 hover:text-blue-700"
+                                        class="flex cursor-pointer items-start gap-2.5 rounded-lg p-1.5 text-xs sm:text-sm text-slate-600 transition hover:bg-slate-50 hover:text-teal-700"
                                     >
 
                                         <input
@@ -160,8 +160,8 @@
                                             )
 
                                             class="mt-0.5 h-4 w-4 rounded
-                                                border-slate-300 text-blue-600
-                                                focus:ring-blue-500"
+                                                border-slate-300 text-teal-600
+                                                focus:ring-teal-500"
                                         >
 
                                         <span class="flex flex-1 items-center justify-between gap-2">
@@ -196,7 +196,7 @@
 
                             <select
                                 name="tahun"
-                                class="w-full rounded-xl border border-slate-200 bg-slate-50/50 px-3 py-2.5 text-sm text-slate-700 focus:border-blue-500 focus:bg-white focus:ring-2 focus:ring-blue-100 transition">
+                                class="w-full rounded-xl border border-slate-200 bg-slate-50/50 px-3 py-2.5 text-sm text-slate-700 focus:border-teal-500 focus:bg-white focus:ring-2 focus:ring-teal-100 transition">
 
                                 <option value="">
                                     Semua Tahun
@@ -228,7 +228,7 @@
 
                             <select
                                 name="sort"
-                                class="w-full rounded-xl border border-slate-200 bg-slate-50/50 px-3 py-2.5 text-sm text-slate-700 focus:border-blue-500 focus:bg-white focus:ring-2 focus:ring-blue-100 transition">
+                                class="w-full rounded-xl border border-slate-200 bg-slate-50/50 px-3 py-2.5 text-sm text-slate-700 focus:border-teal-500 focus:bg-white focus:ring-2 focus:ring-teal-100 transition">
 
                                 <option
                                     value="latest"
@@ -269,7 +269,7 @@
 
                         <button
                             type="submit"
-                            class="w-full rounded-xl bg-blue-600 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-blue-700 active:scale-[0.98]">
+                            class="w-full rounded-xl bg-teal-600 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-teal-700 active:scale-[0.98]">
                             Terapkan Filter
                         </button>
 
@@ -340,7 +340,7 @@
 
                         <a
                             href="{{ route('documents.index') }}"
-                            class="mt-6 inline-block font-semibold text-blue-700 hover:text-blue-900">
+                            class="mt-6 inline-block font-semibold text-teal-700 hover:text-teal-900">
 
                             Reset Pencarian →
 

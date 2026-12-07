@@ -15,7 +15,7 @@
 
                 <a
                     href="{{ route('home') }}"
-                    class="hover:text-blue-700"
+                    class="hover:text-teal-700"
                 >
                     Beranda
                 </a>
@@ -24,7 +24,7 @@
 
                 <a
                     href="{{ route('documents.index') }}"
-                    class="hover:text-blue-700"
+                    class="hover:text-teal-700"
                 >
                     Dokumen
                 </a>
@@ -44,7 +44,7 @@
                     class="inline-flex items-center gap-2 rounded-lg
                         border border-slate-300 bg-white px-4 py-2
                         text-sm font-semibold text-slate-700
-                        transition hover:bg-slate-50 hover:text-blue-700"
+                        transition hover:bg-slate-50 hover:text-teal-700"
                 >
                     <x-heroicon-o-arrow-left class="h-4 w-4" />
 
@@ -90,7 +90,7 @@
 
                     <div class="flex flex-wrap gap-2 mb-4">
 
-                        <span class="inline-flex px-3 py-1 rounded-full bg-blue-100 text-blue-700 text-sm font-semibold">
+                        <span class="inline-flex px-3 py-1 rounded-full bg-teal-100 text-teal-700 text-sm font-semibold">
 
                             {{ $document->category?->nama_kategori ?? '-' }}
 
@@ -183,7 +183,7 @@
                                     border border-slate-200"
                             >
                                 <x-heroicon-o-academic-cap
-                                    class="h-5 w-5 text-blue-600"
+                                    class="h-5 w-5 text-teal-600"
                                 />
                             </div>
 
@@ -211,7 +211,7 @@
                                     border border-slate-200"
                             >
                                 <x-heroicon-o-calendar-days
-                                    class="h-5 w-5 text-blue-600"
+                                    class="h-5 w-5 text-teal-600"
                                 />
                             </div>
 
@@ -239,7 +239,7 @@
                                     border border-slate-200"
                             >
                                 <x-heroicon-o-language
-                                    class="h-5 w-5 text-blue-600"
+                                    class="h-5 w-5 text-teal-600"
                                 />
                             </div>
 
@@ -348,7 +348,7 @@
                                     <div class="mt-4 flex flex-wrap gap-2.5">
                                         <a
                                             href="{{ route('login') }}"
-                                            class="inline-flex items-center gap-1.5 rounded-xl bg-blue-600 px-5 py-2.5 text-xs sm:text-sm font-bold text-white shadow-sm hover:bg-blue-700 transition"
+                                            class="inline-flex items-center gap-1.5 rounded-xl bg-teal-600 px-5 py-2.5 text-xs sm:text-sm font-bold text-white shadow-sm hover:bg-teal-700 transition"
                                         >
                                             <x-heroicon-o-arrow-right-on-rectangle class="h-4 w-4" />
                                             Masuk ke Akun
@@ -362,7 +362,7 @@
 
                             <a
                                 href="{{ route('pdf.viewer', $document) }}"
-                                class="inline-flex items-center gap-2 rounded-xl bg-blue-600 px-6 py-3 font-bold text-white shadow-sm hover:bg-blue-700 active:scale-[0.98] transition">
+                                class="inline-flex items-center gap-2 rounded-xl bg-teal-600 px-6 py-3 font-bold text-white shadow-sm hover:bg-teal-700 active:scale-[0.98] transition">
 
                                 <x-heroicon-o-book-open class="w-5 h-5" />
 
@@ -372,7 +372,7 @@
 
                             <a
                                 href="{{ route('documents.download', $document) }}"
-                                class="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-6 py-3 font-bold text-slate-700 shadow-sm hover:bg-slate-50 hover:text-blue-600 hover:border-blue-200 active:scale-[0.98] transition">
+                                class="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-6 py-3 font-bold text-slate-700 shadow-sm hover:bg-slate-50 hover:text-teal-600 hover:border-teal-200 active:scale-[0.98] transition">
 
                                 <x-heroicon-o-arrow-down-tray class="w-5 h-5 text-slate-400" />
 

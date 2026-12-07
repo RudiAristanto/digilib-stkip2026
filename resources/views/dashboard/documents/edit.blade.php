@@ -94,7 +94,7 @@
                         id="study_program_id"
                         required
                         class="mt-1 block w-full rounded-lg border-gray-300
-                            shadow-sm focus:border-blue-500 focus:ring-blue-500"
+                            shadow-sm focus:border-teal-500 focus:ring-teal-500"
                     >
                         <option value="">Pilih Program Studi</option>
 
@@ -283,7 +283,7 @@
 
                 <button
                     type="submit"
-                    class="rounded-xl bg-blue-700 px-6 py-3 font-semibold text-white hover:bg-blue-800"
+                    class="rounded-xl bg-teal-700 px-6 py-3 font-semibold text-white hover:bg-teal-800"
                 >
                     Simpan Perubahan
                 </button>

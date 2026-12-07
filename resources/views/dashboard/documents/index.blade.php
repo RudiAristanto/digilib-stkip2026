@@ -30,7 +30,7 @@
                     class="inline-flex items-center justify-center gap-2 rounded-xl
                         border border-slate-300 bg-white px-5 py-3
                         font-semibold text-slate-700 transition
-                        hover:bg-slate-50 hover:text-blue-700"
+                        hover:bg-slate-50 hover:text-teal-700"
                 >
                     <x-heroicon-o-arrow-left class="h-5 w-5" />
 
@@ -40,8 +40,8 @@
                 <a
                     href="{{ route('user.documents.create') }}"
                     class="inline-flex items-center justify-center gap-2 rounded-xl
-                        bg-blue-700 px-5 py-3 font-semibold text-white
-                        transition hover:bg-blue-800"
+                        bg-teal-700 px-5 py-3 font-semibold text-white
+                        transition hover:bg-teal-800"
                 >
                     <x-heroicon-o-plus class="h-5 w-5" />
 
@@ -60,7 +60,7 @@
                 href="{{ route('user.documents.index') }}"
                 class="rounded-full px-4 py-2 text-sm font-semibold
                 {{ !request('status')
-                    ? 'bg-blue-700 text-white'
+                    ? 'bg-teal-700 text-white'
                     : 'bg-white text-slate-600 border border-slate-200' }}"
             >
                 Semua
@@ -143,7 +143,7 @@
 
                                     <div class="mb-2 flex flex-wrap gap-2">
 
-                                        <span class="rounded-full bg-blue-100 px-3 py-1 text-xs font-semibold text-blue-700">
+                                        <span class="rounded-full bg-teal-100 px-3 py-1 text-xs font-semibold text-teal-700">
 
                                             {{ $document->category?->nama_kategori ?? '-' }}
 
